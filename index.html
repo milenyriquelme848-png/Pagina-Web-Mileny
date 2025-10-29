@@ -1,0 +1,1455 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Glow & Care - Cuidado de la Piel</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Encabezado -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-brand">
+                <h1 class="logo">Glow & Care</h1>
+                <p class="tagline">Tu belleza natural es tu mejor accesorio ✨</p>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link active">Inicio</a></li>
+                <li><a href="#quiz" class="nav-link">Quiz</a></li>
+                <li><a href="#routines" class="nav-link">Rutinas</a></li>
+                <li><a href="#tracker" class="nav-link">Seguimiento</a></li>
+                <li><a href="#products" class="nav-link">Productos</a></li>
+                <li><a href="#community" class="nav-link">Comunidad</a></li>
+                <li><a href="#tips" class="nav-link">Tips</a></li>
+            </ul>
+
+            <!-- Área de Usuario -->
+            <div class="user-area">
+                <!-- Estado no logueado -->
+                <div class="auth-buttons" id="authButtons">
+                    <button class="login-btn" id="loginBtn">
+                        <span>👤</span>
+                        Iniciar Sesión
+                    </button>
+                    <button class="register-btn" id="registerBtn">
+                        Registrarse
+                    </button>
+                </div>
+
+                <!-- Estado logueado -->
+                <div class="user-profile" id="userProfile" style="display: none;">
+                    <div class="user-info">
+                        <div class="user-avatar" id="userAvatar">👤</div>
+                        <div class="user-details">
+                            <span class="user-name" id="userName">Usuario</span>
+                            <span class="user-type" id="userType">Piel Mixta</span>
+                        </div>
+                    </div>
+                    <div class="user-dropdown" id="userDropdown">
+                        <button class="dropdown-item" id="profileBtn">
+                            <span>👤</span> Mi Perfil
+                        </button>
+                        <button class="dropdown-item" id="favoritesBtn">
+                            <span>❤️</span> Favoritos <span class="favorites-count" id="favoritesCount">0</span>
+                        </button>
+                        <button class="dropdown-item" id="settingsBtn">
+                            <span>⚙️</span> Configuración
+                        </button>
+                        <hr class="dropdown-divider">
+                        <button class="dropdown-item logout" id="logoutBtn">
+                            <span>🚪</span> Cerrar Sesión
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Sección Hero -->
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <h2 class="hero-title">Descubre tu rutina perfecta</h2>
+                <p class="hero-description">
+                    Cada tipo de piel merece cuidados únicos. Encuentra la rutina ideal para ti y
+                    logra ese resplandor natural que siempre has deseado.
+                </p>
+                <div class="hero-buttons">
+                    <button class="cta-button primary">
+                        <span>Hacer Quiz</span>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M9 12l2 2 4-4M21 12c0 4.97-4.03 9-9 9s-9-4.03-9-9 4.03-9 9-9 9 4.03 9 9z" />
+                        </svg>
+                    </button>
+                    <button class="cta-button secondary">
+                        <span>Ver Rutinas</span>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M5 12h14M12 5l7 7-7 7" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- Sección de Rutinas -->
+        <section id="routines" class="routines-section">
+            <div class="container">
+                <h2 class="section-title">Rutinas por Tipo de Piel</h2>
+                <p class="section-subtitle">Encuentra la rutina perfecta para tu tipo de piel</p>
+
+                <div class="routines-grid">
+                    <!-- Rutina Piel Seca -->
+                    <div class="routine-card">
+                        <div class="routine-header">
+                            <div class="routine-icon">🌹</div>
+                            <h3>Piel Seca</h3>
+                        </div>
+                        <div class="routine-steps">
+                            <div class="step">
+                                <div class="step-number">1</div>
+                                <div class="step-content">
+                                    <h4>Limpieza Suave</h4>
+                                    <p>Usa un limpiador cremoso sin sulfatos para no resecar más tu piel</p>
+                                </div>
+                            </div>
+                            <div class="step">
+                                <div class="step-number">2</div>
+                                <div class="step-content">
+                                    <h4>Hidratación Intensa</h4>
+                                    <p>Aplica una crema hidratante rica en ácido hialurónico</p>
+                                </div>
+                            </div>
+                            <div class="step">
+                                <div class="step-number">3</div>
+                                <div class="step-content">
+                                    <h4>Protección Solar</h4>
+                                    <p>SPF 30+ con ingredientes hidratantes para proteger del sol</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Rutina Piel Mixta -->
+                    <div class="routine-card">
+                        <div class="routine-header">
+                            <div class="routine-icon">🌸</div>
+                            <h3>Piel Mixta</h3>
+                        </div>
+                        <div class="routine-steps">
+                            <div class="step">
+                                <div class="step-number">1</div>
+                                <div class="step-content">
+                                    <h4>Limpieza Equilibrada</h4>
+                                    <p>Limpia con gel suave, más intenso en zona T, suave en mejillas</p>
+                                </div>
+                            </div>
+                            <div class="step">
+                                <div class="step-number">2</div>
+                                <div class="step-content">
+                                    <h4>Hidratación Selectiva</h4>
+                                    <p>Crema ligera en zona T, más rica en mejillas secas</p>
+                                </div>
+                            </div>
+                            <div class="step">
+                                <div class="step-number">3</div>
+                                <div class="step-content">
+                                    <h4>Protección Uniforme</h4>
+                                    <p>SPF de textura ligera que no obstruya los poros</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Rutina Piel Grasa -->
+                    <div class="routine-card">
+                        <div class="routine-header">
+                            <div class="routine-icon">🌿</div>
+                            <h3>Piel Grasa</h3>
+                        </div>
+                        <div class="routine-steps">
+                            <div class="step">
+                                <div class="step-number">1</div>
+                                <div class="step-content">
+                                    <h4>Limpieza Profunda</h4>
+                                    <p>Gel limpiador con ácido salicílico para controlar el exceso de grasa</p>
+                                </div>
+                            </div>
+                            <div class="step">
+                                <div class="step-number">2</div>
+                                <div class="step-content">
+                                    <h4>Hidratación Ligera</h4>
+                                    <p>Gel hidratante oil-free que no obstruya los poros</p>
+                                </div>
+                            </div>
+                            <div class="step">
+                                <div class="step-number">3</div>
+                                <div class="step-content">
+                                    <h4>Protección Mate</h4>
+                                    <p>SPF de acabado mate para controlar el brillo</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Rutina Piel Sensible -->
+                    <div class="routine-card">
+                        <div class="routine-header">
+                            <div class="routine-icon">🌼</div>
+                            <h3>Piel Sensible</h3>
+                        </div>
+                        <div class="routine-steps">
+                            <div class="step">
+                                <div class="step-number">1</div>
+                                <div class="step-content">
+                                    <h4>Limpieza Extra Suave</h4>
+                                    <p>Limpieza con agua micelar o limpiador hipoalergénico</p>
+                                </div>
+                            </div>
+                            <div class="step">
+                                <div class="step-number">2</div>
+                                <div class="step-content">
+                                    <h4>Calmante Natural</h4>
+                                    <p>Crema con aloe vera y camomila para calmar irritaciones</p>
+                                </div>
+                            </div>
+                            <div class="step">
+                                <div class="step-number">3</div>
+                                <div class="step-content">
+                                    <h4>Protección Suave</h4>
+                                    <p>SPF mineral sin químicos agresivos</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección de Tips -->
+        <section id="tips" class="tips-section">
+            <div class="container">
+                <h2 class="section-title">Tips Diarios para una Piel Radiante</h2>
+                <p class="section-subtitle">Pequeños cambios que marcan una gran diferencia</p>
+
+                <div class="tips-grid">
+                    <div class="tip-card">
+                        <div class="tip-icon">💧</div>
+                        <h3>Hidratación</h3>
+                        <p>Bebe al menos 8 vasos de agua al día para mantener tu piel hidratada desde adentro</p>
+                    </div>
+
+                    <div class="tip-card">
+                        <div class="tip-icon">🌙</div>
+                        <h3>Sueño Reparador</h3>
+                        <p>Duerme 7-9 horas para permitir que tu piel se regenere durante la noche</p>
+                    </div>
+
+                    <div class="tip-card">
+                        <div class="tip-icon">🧴</div>
+                        <h3>Limpieza Nocturna</h3>
+                        <p>Nunca te vayas a dormir sin limpiar tu piel, sin importar qué tan cansada estés</p>
+                    </div>
+
+                    <div class="tip-card">
+                        <div class="tip-icon">☀️</div>
+                        <h3>Protección Solar</h3>
+                        <p>Usa protector solar todos los días, incluso en interiores y días nublados</p>
+                    </div>
+
+                    <div class="tip-card">
+                        <div class="tip-icon">🥗</div>
+                        <h3>Alimentación</h3>
+                        <p>Incluye frutas y verduras ricas en antioxidantes para una piel más saludable</p>
+                    </div>
+
+                    <div class="tip-card">
+                        <div class="tip-icon">😌</div>
+                        <h3>Manejo del Estrés</h3>
+                        <p>Practica técnicas de relajación como meditación o yoga para reducir el estrés</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección de Productos -->
+        <section id="products" class="products-section">
+            <div class="container">
+                <h2 class="section-title">Productos Recomendados</h2>
+                <p class="section-subtitle">Los mejores aliados para tu rutina de cuidado</p>
+
+                <!-- Filtros de Productos -->
+                <div class="product-filters">
+                    <button class="filter-btn active" data-filter="all">
+                        <span>🌟</span> Todos
+                    </button>
+                    <button class="filter-btn" data-filter="limpieza">
+                        <span>🧴</span> Limpieza
+                    </button>
+                    <button class="filter-btn" data-filter="hidratacion">
+                        <span>💧</span> Hidratación
+                    </button>
+                    <button class="filter-btn" data-filter="tratamiento">
+                        <span>✨</span> Tratamientos
+                    </button>
+                    <button class="filter-btn" data-filter="proteccion">
+                        <span>☀️</span> Protección
+                    </button>
+                </div>
+
+                <div class="products-grid">
+                    <div class="product-card" data-category="hidratacion">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1556228720-195a672e8a03?w=300&h=300&fit=crop&crop=center"
+                                alt="Hidratante Facial Premium" class="product-photo">
+                            <div class="product-badge">Bestseller</div>
+                        </div>
+                        <div class="product-info">
+                            <h3>Hidratante Facial Premium</h3>
+                            <p class="product-description">Crema hidratante con ácido hialurónico y vitamina E. Ideal
+                                para todo tipo de piel, proporciona hidratación intensa y protección antioxidante.</p>
+                            <div class="product-rating">⭐⭐⭐⭐⭐ <span class="rating-count">(1,234 reseñas)</span></div>
+                            <div class="product-price">
+                                <span class="current-price">$29.99</span>
+                                <span class="original-price">$39.99</span>
+                            </div>
+                            <button class="add-to-favorites" data-product="hidratante">
+                                <span class="heart">🤍</span>
+                                <span class="text">Agregar a favoritos</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="product-card" data-category="limpieza">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1571781926291-c477ebfd024b?w=300&h=300&fit=crop&crop=center"
+                                alt="Limpieza Suave Natural" class="product-photo">
+                            <div class="product-badge new">Nuevo</div>
+                        </div>
+                        <div class="product-info">
+                            <h3>Limpieza Suave Natural</h3>
+                            <p class="product-description">Gel limpiador con extractos de aloe vera y camomila. Limpia
+                                profundamente sin resecar, perfecto para piel sensible.</p>
+                            <div class="product-rating">⭐⭐⭐⭐⭐ <span class="rating-count">(892 reseñas)</span></div>
+                            <div class="product-price">
+                                <span class="current-price">$24.99</span>
+                            </div>
+                            <button class="add-to-favorites" data-product="limpiador">
+                                <span class="heart">🤍</span>
+                                <span class="text">Agregar a favoritos</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="product-card" data-category="proteccion">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1556228578-8c89e6adf883?w=300&h=300&fit=crop&crop=center"
+                                alt="Protector Solar Facial" class="product-photo">
+                            <div class="product-badge sale">-25%</div>
+                        </div>
+                        <div class="product-info">
+                            <h3>Protector Solar Facial</h3>
+                            <p class="product-description">SPF 50+ con textura ligera y acabado mate. Protege contra
+                                rayos UVA/UVB sin obstruir poros ni causar brillo.</p>
+                            <div class="product-rating">⭐⭐⭐⭐⭐ <span class="rating-count">(2,156 reseñas)</span></div>
+                            <div class="product-price">
+                                <span class="current-price">$22.49</span>
+                                <span class="original-price">$29.99</span>
+                            </div>
+                            <button class="add-to-favorites" data-product="protector">
+                                <span class="heart">🤍</span>
+                                <span class="text">Agregar a favoritos</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="product-card" data-category="tratamiento">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1620916566398-39f1143ab7be?w=300&h=300&fit=crop&crop=center"
+                                alt="Serum Vitamina C" class="product-photo">
+                            <div class="product-badge premium">Premium</div>
+                        </div>
+                        <div class="product-info">
+                            <h3>Serum Vitamina C</h3>
+                            <p class="product-description">Serum antioxidante con vitamina C pura. Reduce signos de
+                                envejecimiento y aporta luminosidad natural a la piel.</p>
+                            <div class="product-rating">⭐⭐⭐⭐⭐ <span class="rating-count">(3,421 reseñas)</span></div>
+                            <div class="product-price">
+                                <span class="current-price">$34.99</span>
+                            </div>
+                            <button class="add-to-favorites" data-product="serum">
+                                <span class="heart">🤍</span>
+                                <span class="text">Agregar a favoritos</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="product-card" data-category="tratamiento">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1556228453-efd6c1ff04f6?w=300&h=300&fit=crop&crop=center"
+                                alt="Crema Nocturna Reparadora" class="product-photo">
+                            <div class="product-badge">Bestseller</div>
+                        </div>
+                        <div class="product-info">
+                            <h3>Crema Nocturna Reparadora</h3>
+                            <p class="product-description">Crema de noche con retinol y péptidos. Regenera la piel
+                                mientras duermes, reduciendo líneas finas y mejorando la textura.</p>
+                            <div class="product-rating">⭐⭐⭐⭐⭐ <span class="rating-count">(2,847 reseñas)</span></div>
+                            <div class="product-price">
+                                <span class="current-price">$42.99</span>
+                                <span class="original-price">$52.99</span>
+                            </div>
+                            <button class="add-to-favorites" data-product="crema-nocturna">
+                                <span class="heart">🤍</span>
+                                <span class="text">Agregar a favoritos</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="product-card" data-category="hidratacion">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1570194065650-d99fb4bedf0a?w=300&h=300&fit=crop&crop=center"
+                                alt="Serum Ácido Hialurónico" class="product-photo">
+                            <div class="product-badge new">Nuevo</div>
+                        </div>
+                        <div class="product-info">
+                            <h3>Serum Ácido Hialurónico</h3>
+                            <p class="product-description">Serum ultra hidratante con ácido hialurónico de diferentes
+                                pesos moleculares. Hidratación profunda e inmediata.</p>
+                            <div class="product-rating">⭐⭐⭐⭐⭐ <span class="rating-count">(1,956 reseñas)</span></div>
+                            <div class="product-price">
+                                <span class="current-price">$28.99</span>
+                            </div>
+                            <button class="add-to-favorites" data-product="serum-hialuronico">
+                                <span class="heart">🤍</span>
+                                <span class="text">Agregar a favoritos</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="product-card" data-category="limpieza">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1596755389378-c31d21fd1273?w=300&h=300&fit=crop&crop=center"
+                                alt="Tónico Equilibrante" class="product-photo">
+                            <div class="product-badge sale">-30%</div>
+                        </div>
+                        <div class="product-info">
+                            <h3>Tónico Equilibrante</h3>
+                            <p class="product-description">Tónico con agua de rosas y niacinamida. Equilibra el pH,
+                                minimiza poros y prepara la piel para el siguiente paso.</p>
+                            <div class="product-rating">⭐⭐⭐⭐⭐ <span class="rating-count">(1,678 reseñas)</span></div>
+                            <div class="product-price">
+                                <span class="current-price">$17.49</span>
+                                <span class="original-price">$24.99</span>
+                            </div>
+                            <button class="add-to-favorites" data-product="tonico">
+                                <span class="heart">🤍</span>
+                                <span class="text">Agregar a favoritos</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="product-card" data-category="tratamiento">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=300&h=300&fit=crop&crop=center"
+                                alt="Mascarilla Purificante" class="product-photo">
+                            <div class="product-badge premium">Premium</div>
+                        </div>
+                        <div class="product-info">
+                            <h3>Mascarilla Purificante</h3>
+                            <p class="product-description">Mascarilla de arcilla verde con té verde y carbón activado.
+                                Purifica profundamente y controla el exceso de grasa.</p>
+                            <div class="product-rating">⭐⭐⭐⭐⭐ <span class="rating-count">(2,234 reseñas)</span></div>
+                            <div class="product-price">
+                                <span class="current-price">$26.99</span>
+                            </div>
+                            <button class="add-to-favorites" data-product="mascarilla">
+                                <span class="heart">🤍</span>
+                                <span class="text">Agregar a favoritos</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Quiz Interactivo para Tipo de Piel -->
+        <section id="quiz" class="quiz-section">
+            <div class="container">
+                <h2 class="section-title">¿Cuál es tu tipo de piel?</h2>
+                <p class="section-subtitle">Responde nuestro quiz personalizado y descubre la rutina perfecta para ti
+                </p>
+
+                <div class="quiz-container">
+                    <div class="quiz-progress">
+                        <div class="progress-bar">
+                            <div class="progress-fill" id="progressFill"></div>
+                        </div>
+                        <span class="progress-text">Pregunta <span id="currentQuestion">1</span> de <span
+                                id="totalQuestions">5</span></span>
+                    </div>
+
+                    <div class="quiz-content" id="quizContent">
+                        <div class="question active" data-question="1">
+                            <h3>¿Cómo se siente tu piel por las mañanas?</h3>
+                            <div class="options">
+                                <button class="option-btn" data-value="dry">Tirante y seca</button>
+                                <button class="option-btn" data-value="oily">Grasa, especialmente en la zona T</button>
+                                <button class="option-btn" data-value="combination">Grasa en la zona T, normal en
+                                    mejillas</button>
+                                <button class="option-btn" data-value="sensitive">Irritada o enrojecida</button>
+                            </div>
+                        </div>
+
+                        <div class="question" data-question="2">
+                            <h3>¿Cómo reacciona tu piel al sol?</h3>
+                            <div class="options">
+                                <button class="option-btn" data-value="dry">Se reseca mucho</button>
+                                <button class="option-btn" data-value="oily">Produce más grasa</button>
+                                <button class="option-btn" data-value="combination">Varía según la zona</button>
+                                <button class="option-btn" data-value="sensitive">Se irrita fácilmente</button>
+                            </div>
+                        </div>
+
+                        <div class="question" data-question="3">
+                            <h3>¿Con qué frecuencia tienes brotes de acné?</h3>
+                            <div class="options">
+                                <button class="option-btn" data-value="dry">Raramente</button>
+                                <button class="option-btn" data-value="oily">Frecuentemente</button>
+                                <button class="option-btn" data-value="combination">Solo en la zona T</button>
+                                <button class="option-btn" data-value="sensitive">Ocasionalmente, pero se inflaman
+                                    mucho</button>
+                            </div>
+                        </div>
+
+                        <div class="question" data-question="4">
+                            <h3>¿Cómo se ve tu piel sin maquillaje?</h3>
+                            <div class="options">
+                                <button class="option-btn" data-value="dry">Opaca y sin brillo</button>
+                                <button class="option-btn" data-value="oily">Brillante en general</button>
+                                <button class="option-btn" data-value="combination">Brillante en nariz y frente</button>
+                                <button class="option-btn" data-value="sensitive">Enrojecida o con manchas</button>
+                            </div>
+                        </div>
+
+                        <div class="question" data-question="5">
+                            <h3>¿Cómo reacciona tu piel a productos nuevos?</h3>
+                            <div class="options">
+                                <button class="option-btn" data-value="dry">Los absorbe rápidamente</button>
+                                <button class="option-btn" data-value="oily">A veces se siente pesada</button>
+                                <button class="option-btn" data-value="combination">Depende de la zona</button>
+                                <button class="option-btn" data-value="sensitive">Se irrita con facilidad</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="quiz-result" id="quizResult" style="display: none;">
+                        <div class="result-content">
+                            <div class="result-icon" id="resultIcon">🌹</div>
+                            <h3 id="resultTitle">Tu tipo de piel es: Piel Seca</h3>
+                            <p id="resultDescription">Tu piel necesita hidratación intensa y productos suaves que nutran
+                                profundamente.</p>
+                            <button class="result-btn" id="viewRoutineBtn">Ver Mi Rutina Personalizada</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Formulario de registro mejorado -->
+        <section id="registration" class="registration-section">
+            <div class="container">
+                <div class="registration-card">
+                    <div class="registration-header">
+                        <h3>Únete a Glow & Care</h3>
+                        <p>Recibe tips personalizados y ofertas exclusivas</p>
+                    </div>
+                    <form class="registration-form" id="registrationForm">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="userName">Nombre completo</label>
+                                <input type="text" id="userName" name="userName"
+                                    placeholder="Ingresa tu nombre completo" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="userEmail">Correo electrónico</label>
+                                <input type="email" id="userEmail" name="userEmail" placeholder="tu@correo.com"
+                                    required>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="userAge">Edad</label>
+                                <select id="userAge" name="userAge" required>
+                                    <option value="">Selecciona tu edad</option>
+                                    <option value="18-25">18 - 25 años</option>
+                                    <option value="26-35">26 - 35 años</option>
+                                    <option value="36-45">36 - 45 años</option>
+                                    <option value="46-55">46 - 55 años</option>
+                                    <option value="56-65">56 - 65 años</option>
+                                    <option value="65+">Más de 65 años</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="skinType">Tipo de piel</label>
+                                <select id="skinType" name="skinType" required>
+                                    <option value="">Selecciona tu tipo</option>
+                                    <option value="dry">Piel Seca</option>
+                                    <option value="oily">Piel Grasa</option>
+                                    <option value="combination">Piel Mixta</option>
+                                    <option value="sensitive">Piel Sensible</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-group checkbox-group">
+                            <label class="checkbox-label">
+                                <input type="checkbox" id="newsletter" name="newsletter" checked>
+                                <span class="checkmark"></span>
+                                Quiero recibir tips de skincare y ofertas especiales
+                            </label>
+                        </div>
+                        <button type="submit" class="submit-btn">
+                            <span>Registrarse</span>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path d="M5 12h14M12 5l7 7-7 7" />
+                            </svg>
+                        </button>
+                    </form>
+                    <div class="form-footer">
+                        <p>Al registrarte, aceptas nuestros <a href="#" class="terms-link">términos y condiciones</a>
+                        </p>
+                        <div class="social-signup">
+                            <p>O regístrate con:</p>
+                            <div class="social-buttons">
+                                <button class="social-btn google-btn">
+                                    <span>📧</span> Google
+                                </button>
+                                <button class="social-btn facebook-btn">
+                                    <span>📘</span> Facebook
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección de Influencers -->
+        <section id="influencers" class="influencers-section">
+            <div class="container">
+                <h2 class="section-title">Influencers de Skincare</h2>
+                <p class="section-subtitle">Sigue a estas expertas y descubre sus rutinas favoritas</p>
+
+                <div class="influencers-grid">
+                    <div class="influencer-card">
+                        <div class="influencer-image">
+                            <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=300&h=300&fit=crop&crop=face"
+                                alt="Dr. Dray" class="influencer-photo">
+                            <div class="social-badges">
+                                <span class="badge youtube">📺</span>
+                                <span class="badge instagram">📷</span>
+                            </div>
+                        </div>
+                        <div class="influencer-info">
+                            <h3>Dr. Dray</h3>
+                            <p class="influencer-specialty">Dermatóloga & Educadora</p>
+                            <p class="influencer-description">
+                                Dermatóloga certificada que comparte consejos médicos sobre cuidado de la piel.
+                                Sus rutinas están basadas en evidencia científica.
+                            </p>
+                            <div class="influencer-links">
+                                <a href="https://www.youtube.com/@DrDrayzDay" target="_blank"
+                                    class="link-button youtube-link">
+                                    <span>📺</span> Rutina Matutina
+                                </a>
+                                <a href="https://www.instagram.com/drdrayzday/" target="_blank"
+                                    class="link-button instagram-link">
+                                    <span>📷</span> Tips Diarios
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="influencer-card">
+                        <div class="influencer-image">
+                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=300&h=300&fit=crop&crop=face"
+                                alt="Hyram Yarbro" class="influencer-photo">
+                            <div class="social-badges">
+                                <span class="badge youtube">📺</span>
+                                <span class="badge instagram">📷</span>
+                            </div>
+                        </div>
+                        <div class="influencer-info">
+                            <h3>Hyram Yarbro</h3>
+                            <p class="influencer-specialty">Especialista en Ingredientes</p>
+                            <p class="influencer-description">
+                                Experto en ingredientes de skincare que enseña cómo crear rutinas efectivas
+                                sin gastar una fortuna. Conocido por sus reviews honestas.
+                            </p>
+                            <div class="influencer-links">
+                                <a href="https://www.youtube.com/@Hyram" target="_blank"
+                                    class="link-button youtube-link">
+                                    <span>📺</span> Rutina Nocturna
+                                </a>
+                                <a href="https://www.instagram.com/skincarebyhyram/" target="_blank"
+                                    class="link-button instagram-link">
+                                    <span>📷</span> Productos Favoritos
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="influencer-card">
+                        <div class="influencer-image">
+                            <img src="https://images.unsplash.com/photo-1494790108755-2616c9c0e8e3?w=300&h=300&fit=crop&crop=face"
+                                alt="Skincare by Hyram" class="influencer-photo">
+                            <div class="social-badges">
+                                <span class="badge youtube">📺</span>
+                                <span class="badge tiktok">🎵</span>
+                            </div>
+                        </div>
+                        <div class="influencer-info">
+                            <h3>Skincare by Hyram</h3>
+                            <p class="influencer-specialty">Rutinas Simples</p>
+                            <p class="influencer-description">
+                                Especialista en rutinas minimalistas y efectivas. Enseña que menos es más
+                                cuando se trata de cuidar tu piel correctamente.
+                            </p>
+                            <div class="influencer-links">
+                                <a href="https://www.youtube.com/@SkincarebyHyram" target="_blank"
+                                    class="link-button youtube-link">
+                                    <span>📺</span> Rutina Básica
+                                </a>
+                                <a href="https://www.tiktok.com/@skincarebyhyram" target="_blank"
+                                    class="link-button tiktok-link">
+                                    <span>🎵</span> Tips Rápidos
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="influencer-card">
+                        <div class="influencer-image">
+                            <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=300&h=300&fit=crop&crop=face"
+                                alt="Cassandra Bankson" class="influencer-photo">
+                            <div class="social-badges">
+                                <span class="badge youtube">📺</span>
+                                <span class="badge instagram">📷</span>
+                            </div>
+                        </div>
+                        <div class="influencer-info">
+                            <h3>Cassandra Bankson</h3>
+                            <p class="influencer-specialty">Piel Problemática</p>
+                            <p class="influencer-description">
+                                Experta en el manejo de acné y piel problemática. Comparte su experiencia
+                                personal y rutinas que realmente funcionan.
+                            </p>
+                            <div class="influencer-links">
+                                <a href="https://www.youtube.com/@CassandraBankson" target="_blank"
+                                    class="link-button youtube-link">
+                                    <span>📺</span> Rutina Anti-Acné
+                                </a>
+                                <a href="https://www.instagram.com/cassandrabankson/" target="_blank"
+                                    class="link-button instagram-link">
+                                    <span>📷</span> Transformaciones
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="influencer-card">
+                        <div class="influencer-image">
+                            <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=300&h=300&fit=crop&crop=face"
+                                alt="Liah Yoo" class="influencer-photo">
+                            <div class="social-badges">
+                                <span class="badge youtube">📺</span>
+                                <span class="badge instagram">📷</span>
+                            </div>
+                        </div>
+                        <div class="influencer-info">
+                            <h3>Liah Yoo</h3>
+                            <p class="influencer-specialty">K-Beauty Expert</p>
+                            <p class="influencer-description">
+                                Fundadora de Krave Beauty y experta en K-Beauty. Enseña sobre ingredientes
+                                coreanos y rutinas de múltiples pasos.
+                            </p>
+                            <div class="influencer-links">
+                                <a href="https://www.youtube.com/@LiahYoo" target="_blank"
+                                    class="link-button youtube-link">
+                                    <span>📺</span> K-Beauty Routine
+                                </a>
+                                <a href="https://www.instagram.com/liahyoo/" target="_blank"
+                                    class="link-button instagram-link">
+                                    <span>📷</span> Productos K-Beauty
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="influencer-card">
+                        <div class="influencer-image">
+                            <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=300&h=300&fit=crop&crop=face"
+                                alt="James Welsh" class="influencer-photo">
+                            <div class="social-badges">
+                                <span class="badge youtube">📺</span>
+                                <span class="badge tiktok">🎵</span>
+                            </div>
+                        </div>
+                        <div class="influencer-info">
+                            <h3>James Welsh</h3>
+                            <p class="influencer-specialty">Skincare Reviews</p>
+                            <p class="influencer-description">
+                                Reviewer honesto de productos de skincare. Su canal es perfecto para
+                                encontrar productos que realmente valen la pena.
+                            </p>
+                            <div class="influencer-links">
+                                <a href="https://www.youtube.com/@JamesWelsh" target="_blank"
+                                    class="link-button youtube-link">
+                                    <span>📺</span> Reviews Semanales
+                                </a>
+                                <a href="https://www.tiktok.com/@jameswelsh" target="_blank"
+                                    class="link-button tiktok-link">
+                                    <span>🎵</span> Skincare Hacks
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="influencer-card">
+                        <div class="influencer-image">
+                            <img src="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?w=300&h=300&fit=crop&crop=face"
+                                alt="Caroline Hirons" class="influencer-photo">
+                            <div class="social-badges">
+                                <span class="badge youtube">📺</span>
+                                <span class="badge instagram">📷</span>
+                            </div>
+                        </div>
+                        <div class="influencer-info">
+                            <h3>Caroline Hirons</h3>
+                            <p class="influencer-specialty">Skincare Authority</p>
+                            <p class="influencer-description">
+                                Autoridad mundial en skincare con más de 20 años de experiencia. Sus recomendaciones
+                                son seguidas por millones de personas en todo el mundo.
+                            </p>
+                            <div class="influencer-links">
+                                <a href="https://www.youtube.com/@CarolineHirons" target="_blank"
+                                    class="link-button youtube-link">
+                                    <span>📺</span> Rutinas Expertas
+                                </a>
+                                <a href="https://www.instagram.com/carolinehirons/" target="_blank"
+                                    class="link-button instagram-link">
+                                    <span>📷</span> Consejos Pro
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="influencer-card">
+                        <div class="influencer-image">
+                            <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?w=300&h=300&fit=crop&crop=face"
+                                alt="Gothamista" class="influencer-photo">
+                            <div class="social-badges">
+                                <span class="badge youtube">📺</span>
+                                <span class="badge instagram">📷</span>
+                            </div>
+                        </div>
+                        <div class="influencer-info">
+                            <h3>Gothamista</h3>
+                            <p class="influencer-specialty">K-Beauty & Wellness</p>
+                            <p class="influencer-description">
+                                Experta en K-Beauty y bienestar holístico. Enseña rutinas coreanas auténticas
+                                y cómo integrar el cuidado de la piel en un estilo de vida saludable.
+                            </p>
+                            <div class="influencer-links">
+                                <a href="https://www.youtube.com/@Gothamista" target="_blank"
+                                    class="link-button youtube-link">
+                                    <span>📺</span> K-Beauty Secrets
+                                </a>
+                                <a href="https://www.instagram.com/gothamista/" target="_blank"
+                                    class="link-button instagram-link">
+                                    <span>📷</span> Wellness Tips
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="influencer-card">
+                        <div class="influencer-image">
+                            <img src="https://images.unsplash.com/photo-1489424731084-a5d8b219a5bb?w=300&h=300&fit=crop&crop=face"
+                                alt="Mixed Makeup" class="influencer-photo">
+                            <div class="social-badges">
+                                <span class="badge youtube">📺</span>
+                                <span class="badge tiktok">🎵</span>
+                            </div>
+                        </div>
+                        <div class="influencer-info">
+                            <h3>Mixed Makeup</h3>
+                            <p class="influencer-specialty">Skincare for All</p>
+                            <p class="influencer-description">
+                                Especialista en skincare inclusivo para todos los tonos de piel. Sus rutinas
+                                están diseñadas para abordar las necesidades específicas de pieles diversas.
+                            </p>
+                            <div class="influencer-links">
+                                <a href="https://www.youtube.com/@MixedMakeup" target="_blank"
+                                    class="link-button youtube-link">
+                                    <span>📺</span> Rutinas Inclusivas
+                                </a>
+                                <a href="https://www.tiktok.com/@mixedmakeup" target="_blank"
+                                    class="link-button tiktok-link">
+                                    <span>🎵</span> Skincare Hacks
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Pie de Página -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <h3>Glow & Care</h3>
+                    <p>Cuidando tu belleza natural cada día</p>
+                </div>
+                <div class="footer-info">
+                    <p>Creado por <strong>Mileny Riquelme</strong> - Clase de <strong>Desarrollo Web</strong></p>
+                    <p>Proyecto académico para aprender HTML y CSS</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal de Producto -->
+    <div class="modal-overlay" id="productModal" style="display: none;">
+        <div class="modal-content product-modal">
+            <div class="modal-header">
+                <h3 id="productModalTitle">Producto</h3>
+                <button class="modal-close" id="closeProductModal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div class="product-modal-content">
+                    <!-- Imagen y info básica -->
+                    <div class="product-modal-header">
+                        <div class="product-modal-image">
+                            <div class="product-modal-placeholder" id="productModalIcon">🧴</div>
+                            <div class="product-modal-badge" id="productModalBadge">Bestseller</div>
+                        </div>
+                        <div class="product-modal-info">
+                            <h2 id="productModalName">Nombre del Producto</h2>
+                            <div class="product-modal-rating">
+                                <span id="productModalStars">⭐⭐⭐⭐⭐</span>
+                                <span id="productModalReviewCount">(1,234 reseñas)</span>
+                            </div>
+                            <div class="product-modal-price">
+                                <span class="current-price" id="productModalCurrentPrice">$29.99</span>
+                                <span class="original-price" id="productModalOriginalPrice"
+                                    style="display: none;">$39.99</span>
+                            </div>
+                            <p class="product-modal-description" id="productModalDescription">
+                                Descripción del producto aquí...
+                            </p>
+                            <button class="add-to-favorites modal-favorite-btn" id="modalFavoriteBtn">
+                                <span class="heart">🤍</span>
+                                <span class="text">Agregar a favoritos</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Tabs de información -->
+                    <div class="product-tabs">
+                        <button class="tab-btn active" data-tab="ingredients">
+                            <span>🧪</span> Ingredientes
+                        </button>
+                        <button class="tab-btn" data-tab="howto">
+                            <span>📋</span> Modo de Uso
+                        </button>
+                        <button class="tab-btn" data-tab="reviews">
+                            <span>💬</span> Reseñas
+                        </button>
+                        <button class="tab-btn" data-tab="benefits">
+                            <span>✨</span> Beneficios
+                        </button>
+                    </div>
+
+                    <!-- Contenido de tabs -->
+                    <div class="tab-content">
+                        <!-- Tab Ingredientes -->
+                        <div class="tab-panel active" id="ingredients">
+                            <h4>Ingredientes Principales</h4>
+                            <div class="ingredients-list" id="productIngredients">
+                                <div class="ingredient-item">
+                                    <span class="ingredient-name">Ácido Hialurónico</span>
+                                    <span class="ingredient-benefit">Hidratación profunda</span>
+                                </div>
+                            </div>
+                            <div class="ingredients-full">
+                                <h5>Lista Completa de Ingredientes (INCI)</h5>
+                                <p class="inci-list" id="productInciList">
+                                    Aqua, Sodium Hyaluronate, Glycerin, Tocopherol...
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- Tab Modo de Uso -->
+                        <div class="tab-panel" id="howto">
+                            <h4>¿Cómo usar este producto?</h4>
+                            <div class="usage-steps" id="productUsage">
+                                <div class="usage-step">
+                                    <div class="step-number">1</div>
+                                    <div class="step-text">Aplica sobre piel limpia</div>
+                                </div>
+                            </div>
+                            <div class="usage-tips">
+                                <h5>💡 Tips de Uso</h5>
+                                <ul id="productTips">
+                                    <li>Usa por la mañana y noche</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <!-- Tab Reseñas -->
+                        <div class="tab-panel" id="reviews">
+                            <div class="reviews-summary">
+                                <div class="rating-breakdown">
+                                    <div class="overall-rating">
+                                        <span class="rating-number" id="overallRating">4.8</span>
+                                        <div class="rating-stars" id="overallStars">⭐⭐⭐⭐⭐</div>
+                                        <span class="total-reviews" id="totalReviews">1,234 reseñas</span>
+                                    </div>
+                                    <div class="rating-bars">
+                                        <div class="rating-bar">
+                                            <span>5⭐</span>
+                                            <div class="bar">
+                                                <div class="fill" style="width: 75%"></div>
+                                            </div>
+                                            <span>75%</span>
+                                        </div>
+                                        <div class="rating-bar">
+                                            <span>4⭐</span>
+                                            <div class="bar">
+                                                <div class="fill" style="width: 20%"></div>
+                                            </div>
+                                            <span>20%</span>
+                                        </div>
+                                        <div class="rating-bar">
+                                            <span>3⭐</span>
+                                            <div class="bar">
+                                                <div class="fill" style="width: 3%"></div>
+                                            </div>
+                                            <span>3%</span>
+                                        </div>
+                                        <div class="rating-bar">
+                                            <span>2⭐</span>
+                                            <div class="bar">
+                                                <div class="fill" style="width: 1%"></div>
+                                            </div>
+                                            <span>1%</span>
+                                        </div>
+                                        <div class="rating-bar">
+                                            <span>1⭐</span>
+                                            <div class="bar">
+                                                <div class="fill" style="width: 1%"></div>
+                                            </div>
+                                            <span>1%</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="reviews-list" id="reviewsList">
+                                <!-- Las reseñas se cargarán dinámicamente -->
+                            </div>
+                        </div>
+
+                        <!-- Tab Beneficios -->
+                        <div class="tab-panel" id="benefits">
+                            <h4>Beneficios del Producto</h4>
+                            <div class="benefits-grid" id="productBenefits">
+                                <div class="benefit-item">
+                                    <div class="benefit-icon">💧</div>
+                                    <div class="benefit-text">
+                                        <h5>Hidratación Intensa</h5>
+                                        <p>Proporciona hidratación profunda y duradera</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="skin-types">
+                                <h5>Ideal para:</h5>
+                                <div class="skin-type-tags" id="productSkinTypes">
+                                    <span class="skin-tag">Piel Seca</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal de Favoritos -->
+    <div class="modal-overlay" id="favoritesModal" style="display: none;">
+        <div class="modal-content favorites-modal">
+            <div class="modal-header">
+                <h3>Mis Productos Favoritos</h3>
+                <button class="modal-close" id="closeFavoritesModal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div class="favorites-content">
+                    <div class="favorites-stats">
+                        <div class="stat-item">
+                            <span class="stat-number" id="totalFavorites">0</span>
+                            <span class="stat-label">Productos Favoritos</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number" id="totalValue">$0</span>
+                            <span class="stat-label">Valor Total</span>
+                        </div>
+                    </div>
+                    <div class="favorites-list" id="favoritesList">
+                        <div class="empty-favorites">
+                            <div class="empty-icon">💔</div>
+                            <h4>No tienes productos favoritos aún</h4>
+                            <p>Explora nuestros productos y agrega tus favoritos haciendo click en el corazón</p>
+                            <button class="browse-products-btn" id="browseProductsBtn">Explorar Productos</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal de Perfil -->
+    <div class="modal-overlay" id="profileModal" style="display: none;">
+        <div class="modal-content profile-modal">
+            <div class="modal-header">
+                <h3>Mi Perfil</h3>
+                <button class="modal-close" id="closeProfileModal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div class="profile-content">
+                    <div class="profile-header">
+                        <div class="profile-avatar-section">
+                            <div class="profile-avatar" id="profileAvatar">👤</div>
+                            <button class="change-avatar-btn" id="changeAvatarBtn">Cambiar Avatar</button>
+                        </div>
+                        <div class="profile-info">
+                            <h2 id="profileName">Usuario</h2>
+                            <p id="profileEmail">usuario@email.com</p>
+                            <span class="profile-member-since">Miembro desde <span id="memberSince">Enero
+                                    2024</span></span>
+                        </div>
+                    </div>
+
+                    <div class="profile-tabs">
+                        <button class="profile-tab-btn active" data-tab="info">
+                            <span>👤</span> Información Personal
+                        </button>
+                        <button class="profile-tab-btn" data-tab="skin">
+                            <span>🌸</span> Mi Tipo de Piel
+                        </button>
+                        <button class="profile-tab-btn" data-tab="activity">
+                            <span>📊</span> Mi Actividad
+                        </button>
+                    </div>
+
+                    <div class="profile-tab-content">
+                        <!-- Tab Información Personal -->
+                        <div class="profile-tab-panel active" id="info">
+                            <form class="profile-form" id="profileForm">
+                                <div class="form-row">
+                                    <div class="form-group">
+                                        <label for="profileNameInput">Nombre Completo</label>
+                                        <input type="text" id="profileNameInput" name="name"
+                                            placeholder="Tu nombre completo">
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="profileEmailInput">Correo Electrónico</label>
+                                        <input type="email" id="profileEmailInput" name="email"
+                                            placeholder="tu@correo.com">
+                                    </div>
+                                </div>
+                                <div class="form-row">
+                                    <div class="form-group">
+                                        <label for="profileAgeInput">Edad</label>
+                                        <select id="profileAgeInput" name="age">
+                                            <option value="">Selecciona tu edad</option>
+                                            <option value="18-25">18 - 25 años</option>
+                                            <option value="26-35">26 - 35 años</option>
+                                            <option value="36-45">36 - 45 años</option>
+                                            <option value="46-55">46 - 55 años</option>
+                                            <option value="56-65">56 - 65 años</option>
+                                            <option value="65+">Más de 65 años</option>
+                                        </select>
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="profileSkinTypeInput">Tipo de Piel</label>
+                                        <select id="profileSkinTypeInput" name="skinType">
+                                            <option value="">Selecciona tu tipo</option>
+                                            <option value="dry">Piel Seca</option>
+                                            <option value="oily">Piel Grasa</option>
+                                            <option value="combination">Piel Mixta</option>
+                                            <option value="sensitive">Piel Sensible</option>
+                                        </select>
+                                    </div>
+                                </div>
+                                <button type="submit" class="save-profile-btn">
+                                    <span>💾</span> Guardar Cambios
+                                </button>
+                            </form>
+                        </div>
+
+                        <!-- Tab Tipo de Piel -->
+                        <div class="profile-tab-panel" id="skin">
+                            <div class="skin-analysis">
+                                <div class="current-skin-type">
+                                    <div class="skin-type-icon" id="currentSkinIcon">🌸</div>
+                                    <div class="skin-type-info">
+                                        <h4 id="currentSkinType">Piel Mixta</h4>
+                                        <p id="currentSkinDescription">Tu piel tiene diferentes necesidades en distintas
+                                            zonas.</p>
+                                    </div>
+                                </div>
+                                <div class="skin-recommendations">
+                                    <h5>Productos Recomendados para tu Tipo de Piel</h5>
+                                    <div class="recommended-products" id="recommendedProducts">
+                                        <!-- Se llenarán dinámicamente -->
+                                    </div>
+                                </div>
+                                <button class="retake-quiz-btn" id="retakeQuizBtn">
+                                    <span>🔄</span> Volver a Hacer el Quiz
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Tab Actividad -->
+                        <div class="profile-tab-panel" id="activity">
+                            <div class="activity-stats">
+                                <div class="activity-grid">
+                                    <div class="activity-item">
+                                        <div class="activity-icon">❤️</div>
+                                        <div class="activity-info">
+                                            <span class="activity-number" id="activityFavorites">0</span>
+                                            <span class="activity-label">Productos Favoritos</span>
+                                        </div>
+                                    </div>
+                                    <div class="activity-item">
+                                        <div class="activity-icon">🛒</div>
+                                        <div class="activity-info">
+                                            <span class="activity-number">0</span>
+                                            <span class="activity-label">Productos Vistos</span>
+                                        </div>
+                                    </div>
+                                    <div class="activity-item">
+                                        <div class="activity-icon">📅</div>
+                                        <div class="activity-info">
+                                            <span class="activity-number" id="daysSinceMember">0</span>
+                                            <span class="activity-label">Días como Miembro</span>
+                                        </div>
+                                    </div>
+                                    <div class="activity-item">
+                                        <div class="activity-icon">🎯</div>
+                                        <div class="activity-info">
+                                            <span class="activity-number">1</span>
+                                            <span class="activity-label">Quiz Completado</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal de Configuración -->
+    <div class="modal-overlay" id="settingsModal" style="display: none;">
+        <div class="modal-content settings-modal">
+            <div class="modal-header">
+                <h3>Configuración</h3>
+                <button class="modal-close" id="closeSettingsModal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div class="settings-content">
+                    <div class="settings-section">
+                        <h4><span>🔔</span> Notificaciones</h4>
+                        <div class="setting-item">
+                            <div class="setting-info">
+                                <label>Newsletter de Skincare</label>
+                                <p>Recibe tips y consejos semanales sobre cuidado de la piel</p>
+                            </div>
+                            <label class="toggle-switch">
+                                <input type="checkbox" id="newsletterToggle" checked>
+                                <span class="toggle-slider"></span>
+                            </label>
+                        </div>
+                        <div class="setting-item">
+                            <div class="setting-info">
+                                <label>Ofertas y Promociones</label>
+                                <p>Notificaciones sobre descuentos y productos nuevos</p>
+                            </div>
+                            <label class="toggle-switch">
+                                <input type="checkbox" id="offersToggle" checked>
+                                <span class="toggle-slider"></span>
+                            </label>
+                        </div>
+                        <div class="setting-item">
+                            <div class="setting-info">
+                                <label>Recordatorios de Rutina</label>
+                                <p>Recordatorios para mantener tu rutina de skincare</p>
+                            </div>
+                            <label class="toggle-switch">
+                                <input type="checkbox" id="remindersToggle">
+                                <span class="toggle-slider"></span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="settings-section">
+                        <h4><span>🎨</span> Apariencia</h4>
+                        <div class="setting-item">
+                            <div class="setting-info">
+                                <label>Tema de Color</label>
+                                <p>Personaliza los colores de la aplicación</p>
+                            </div>
+                            <select class="setting-select" id="themeSelect">
+                                <option value="pink">Rosa Pastel (Actual)</option>
+                                <option value="purple">Púrpura Suave</option>
+                                <option value="green">Verde Natural</option>
+                                <option value="blue">Azul Serenidad</option>
+                            </select>
+                        </div>
+                        <div class="setting-item">
+                            <div class="setting-info">
+                                <label>Animaciones</label>
+                                <p>Habilitar o deshabilitar animaciones de la interfaz</p>
+                            </div>
+                            <label class="toggle-switch">
+                                <input type="checkbox" id="animationsToggle" checked>
+                                <span class="toggle-slider"></span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="settings-section">
+                        <h4><span>🔒</span> Privacidad</h4>
+                        <div class="setting-item">
+                            <div class="setting-info">
+                                <label>Perfil Público</label>
+                                <p>Permitir que otros usuarios vean tu perfil</p>
+                            </div>
+                            <label class="toggle-switch">
+                                <input type="checkbox" id="publicProfileToggle">
+                                <span class="toggle-slider"></span>
+                            </label>
+                        </div>
+                        <div class="setting-item">
+                            <div class="setting-info">
+                                <label>Compartir Datos de Uso</label>
+                                <p>Ayúdanos a mejorar la app compartiendo datos anónimos</p>
+                            </div>
+                            <label class="toggle-switch">
+                                <input type="checkbox" id="analyticsToggle" checked>
+                                <span class="toggle-slider"></span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="settings-section">
+                        <h4><span>📱</span> Cuenta</h4>
+                        <div class="setting-actions">
+                            <button class="setting-action-btn secondary" id="exportDataBtn">
+                                <span>📥</span> Exportar Mis Datos
+                            </button>
+                            <button class="setting-action-btn secondary" id="changePasswordBtn">
+                                <span>🔑</span> Cambiar Contraseña
+                            </button>
+                            <button class="setting-action-btn danger" id="deleteAccountBtn">
+                                <span>🗑️</span> Eliminar Cuenta
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="settings-footer">
+                        <button class="save-settings-btn" id="saveSettingsBtn">
+                            <span>💾</span> Guardar Configuración
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal de Login -->
+    <div class="modal-overlay" id="loginModal" style="display: none;">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Iniciar Sesión</h3>
+                <button class="modal-close" id="closeLoginModal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <form class="login-form" id="loginForm">
+                    <div class="form-group">
+                        <label for="loginEmail">Correo electrónico</label>
+                        <input type="email" id="loginEmail" name="email" placeholder="tu@correo.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="loginPassword">Contraseña</label>
+                        <input type="password" id="loginPassword" name="password" placeholder="Tu contraseña" required>
+                    </div>
+                    <div class="form-group checkbox-group">
+                        <label class="checkbox-label">
+                            <input type="checkbox" id="rememberMe" name="rememberMe">
+                            <span class="checkmark"></span>
+                            Recordarme
+                        </label>
+                    </div>
+                    <button type="submit" class="login-submit-btn">
+                        <span>Iniciar Sesión</span>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4M10 17l5-5-5-5M21 12H9" />
+                        </svg>
+                    </button>
+                </form>
+                <div class="login-footer">
+                    <p>¿No tienes cuenta? <a href="#" id="switchToRegister" class="switch-link">Regístrate aquí</a></p>
+                    <div class="social-login">
+                        <p>O inicia sesión con:</p>
+                        <div class="social-buttons">
+                            <button class="social-btn google-btn" id="googleLogin">
+                                <span>📧</span> Google
+                            </button>
+                            <button class="social-btn facebook-btn" id="facebookLogin">
+                                <span>📘</span> Facebook
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
